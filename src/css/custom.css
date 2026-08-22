@@ -1,0 +1,21 @@
+/* Cuebit Systems brand colors (teal) */
+:root {
+  --ifm-color-primary: #0D9488;
+  --ifm-color-primary-dark: #0B8377;
+  --ifm-color-primary-darker: #0A7A6F;
+  --ifm-color-primary-darkest: #08655C;
+  --ifm-color-primary-light: #0FA599;
+  --ifm-color-primary-lighter: #10AEA1;
+  --ifm-color-primary-lightest: #2DD4BF;
+  --ifm-code-font-size: 95%;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #2DD4BF;
+  --ifm-color-primary-dark: #14C4AD;
+  --ifm-color-primary-darker: #12B8A2;
+  --ifm-color-primary-darkest: #0F9885;
+  --ifm-color-primary-light: #46D9C6;
+  --ifm-color-primary-lighter: #52DCCA;
+  --ifm-color-primary-lightest: #7BE4D6;
+}
